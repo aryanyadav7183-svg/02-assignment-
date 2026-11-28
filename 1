@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6;
+            color: #333333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Demonstrating display: inline */
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav a {
+            color: #ecf0f1;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        /* ID Selector & CSS Box Model */
+        #profile-card {
+            width: 450px;
+            min-height: 500px;
+            background-color: #ffffff;
+            border: 2px solid #2c3e50;
+            padding: 25px;
+            margin: 30px auto;
+            border-radius: 8px;
+        }
+
+        /* Demonstrating display: block */
+        .profile-img {
+            display: block;
+            margin: 0 auto 15px auto;
+            border: 3px solid #3498db;
+            border-radius: 50%;
+        }
+
+        /* Class Selector */
+        .student-info {
+            text-align: center;
+            font-size: 18px;
+        }
+
+        /* Demonstrating display: inline-block */
+        .skill-tag {
+            display: inline-block;
+            background-color: #e1f5fe;
+            color: #0277bd;
+            padding: 5px 10px;
+            margin: 5px;
+            border: 1px solid #0277bd;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: #ffffff;
+            text-align: center;
+            padding: 12px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Student Profile</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#goals">Career Goals</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="profile-card">
+            <img src="https://via.placeholder.com/150" alt="Student Photo" width="150" height="150" title="Aarav Sharma" class="profile-img">
+            
+            <div class="student-info" id="about">
+                <h2>Aarav Sharma</h2>
+                <p><strong>Course:</strong> Bachelor of Computer Applications (BCA)</p>
+                <p>A passionate web development learner focused on building clean and responsive websites.</p>
+            </div>
+
+            <div id="skills">
+                <h3>Skills</h3>
+                <ul>
+                    <li class="skill-tag">HTML5</li>
+                    <li class="skill-tag">CSS3</li>
+                    <li class="skill-tag">JavaScript</li>
+                    <li class="skill-tag">Python</li>
+                </ul>
+            </div>
+
+            <div id="goals">
+                <h3>Career & Learning Goals</h3>
+                <ol>
+                    <li>Master responsive frontend web design.</li>
+                    <li>Build full-stack web applications.</li>
+                    <li>Contribute to open-source projects.</li>
+                    <li>Secure a Software Developer role.</li>
+                </ol>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Student Profile Page</p>
+    </footer>
+
+</body>
+</html>
