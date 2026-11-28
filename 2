@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Course Information</title>
+    <style>
+        /* Element Selector */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #eef2f3;
+            color: #222;
+            margin: 20px;
+        }
+
+        header {
+            background-color: #004d40;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        /* ID Selector with Border, Margin, Padding */
+        #course-section {
+            background-color: #ffffff;
+            border: 2px solid #004d40;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 800px;
+        }
+
+        /* Class Selector & display: inline-block */
+        .badge {
+            display: inline-block;
+            background-color: #b2dfdb;
+            color: #004d40;
+            padding: 6px 12px;
+            margin: 5px 5px 15px 0;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        /* display: block */
+        .course-banner {
+            display: block;
+            margin: 15px 0;
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ccc;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #004d40;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #004d40;
+            color: white;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>College Course Information</h1>
+    </header>
+
+    <main>
+        <section id="course-section">
+            <h2>National Institute of Technology & Management</h2>
+            <p class="badge">Course: BCA</p>
+            <p class="badge">Duration: 3 Years (6 Semesters)</p>
+            <p class="badge">Eligibility: 10+2 with Mathematics/Computer Science</p>
+
+            <img src="https://via.placeholder.com/700x200?text=Computer+Science+Lab" alt="BCA Course Image" class="course-banner">
+
+            <h3>Core Subjects</h3>
+            <ul>
+                <li>Web Technologies (HTML, CSS, JS)</li>
+                <li>Database Management Systems (DBMS)</li>
+                <li>Data Structures and Algorithms</li>
+            </ul>
+
+            <h3>Admission Steps</h3>
+            <ol>
+                <li>Fill out the online application form.</li>
+                <li>Appear for the entrance test / merit screening.</li>
+                <li>Complete document verification and fee payment.</li>
+            </ol>
+
+            <h3>Curriculum Structure</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Semester</th>
+                        <th>Subject</th>
+                        <th>Credits</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Semester 1</td>
+                        <td>Programming in C</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>Semester 2</td>
+                        <td>Web Design & Development</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>Semester 3</td>
+                        <td>Database Management Systems</td>
+                        <td>4</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p style="margin-top: 20px;">
+                For more details, visit the <a href="https://www.ugc.gov.in/" target="_blank">Official College Website</a>.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 College Admissions Department</p>
+    </footer>
+
+</body>
+</html>
